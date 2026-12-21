@@ -25,7 +25,7 @@
     "@gsap/react": "2.1.2",
     "gsap": "3.15.1",
     "lucide-react": "1.94.0",
-    "motion": "14.14.0",
+    "motion": "15.0.3",
     "next": "16.5.3",
     "nodemailer": "^10.6.7",
     "react": "19.3.1",
